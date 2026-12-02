@@ -242,24 +242,35 @@
 
             <!-- Блок скачивания -->
             <div class="w-full sm:w-auto flex flex-col items-start gap-3">
-              <a href="https://github.com/hydroimperium/poradoc-web/releases/latest/download/PoraDoc-v1.4.apk"
-                 class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 sm:px-9 py-4 sm:py-4.5 rounded-2xl bg-gradient-to-r from-emerald-500 via-green-600 to-emerald-600 hover:from-emerald-400 hover:via-green-500 hover:to-emerald-500 text-white text-base sm:text-lg font-extrabold shadow-button hover:shadow-button-hover hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.99] transition-all duration-200 group focus:outline-none"
-                 download="PoraDoc-v1.4.apk" id="hero-download-btn">
-                <!-- Android Icon -->
-                <svg class="w-6 h-6 fill-current flex-shrink-0" viewBox="0 0 24 24">
-                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-1.0003 0-.5517.4482-1.0002.9993-1.0002.5517 0 .9996.4485.9996 1.0002 0 .5517-.4479 1.0003-.9996 1.0003m-11.046 0c-.5511 0-.9993-.4486-.9993-1.0003 0-.5517.4482-1.0002.9993-1.0002.5517 0 .9996.4485.9996 1.0002 0 .5517-.4479 1.0003-.9996 1.0003m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.4116 13.8533 8.136 12 8.136c-1.8533 0-3.5902.2756-5.1368.8137L4.8409 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
-                </svg>
-                <span id="hero-download-label">Скачать PoraDoc-v1.4.apk</span>
-                <!-- Download arrow icon -->
-                <svg class="w-5 h-5 flex-shrink-0 transition-transform duration-200 group-hover:translate-y-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                </svg>
-              </a>
+              <div class="w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                <a href="https://github.com/hydroimperium/poradoc-web/releases/latest/download/PoraDoc-v1.4.apk"
+                   class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-7 py-4 rounded-2xl bg-gradient-to-r from-emerald-500 via-green-600 to-emerald-600 hover:from-emerald-400 hover:via-green-500 hover:to-emerald-500 text-white text-base font-extrabold shadow-button hover:shadow-button-hover hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.99] transition-all duration-200 group focus:outline-none"
+                   download="PoraDoc-v1.4.apk" id="hero-download-btn">
+                  <!-- Android Icon -->
+                  <svg class="w-6 h-6 fill-current flex-shrink-0" viewBox="0 0 24 24">
+                    <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-1.0003 0-.5517.4482-1.0002.9993-1.0002.5517 0 .9996.4485.9996 1.0002 0 .5517-.4479 1.0003-.9996 1.0003m-11.046 0c-.5511 0-.9993-.4486-.9993-1.0003 0-.5517.4482-1.0002.9993-1.0002.5517 0 .9996.4485.9996 1.0002 0 .5517-.4479 1.0003-.9996 1.0003m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.4116 13.8533 8.136 12 8.136c-1.8533 0-3.5902.2756-5.1368.8137L4.8409 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+                  </svg>
+                  <span id="hero-download-label">Скачать PoraDoc-v1.4.apk</span>
+                  <!-- Download arrow icon -->
+                  <svg class="w-5 h-5 flex-shrink-0 transition-transform duration-200 group-hover:translate-y-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                  </svg>
+                </a>
+
+                <a href="./app/"
+                   class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl bg-white/95 hover:bg-emerald-50 text-textHeadline border-2 border-emerald-300/80 hover:border-emerald-500 text-base font-extrabold shadow-wellness hover:-translate-y-0.5 active:scale-[0.99] transition-all duration-200 focus:outline-none">
+                  <!-- Apple / Web Icon -->
+                  <svg class="w-5 h-5 fill-current flex-shrink-0 text-emerald-700" viewBox="0 0 24 24">
+                    <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3"/>
+                  </svg>
+                  <span>Веб-версия (iPhone)</span>
+                </a>
+              </div>
 
               <!-- Подпись под кнопкой -->
               <p class="text-xs sm:text-sm text-textSecondary font-medium flex items-center gap-1.5 flex-wrap">
                 <span class="inline-block w-2 h-2 rounded-full bg-emerald-500"></span>
-                <span>Версия 1.4 • Android 8.0 и новее • Бесплатно</span>
+                <span>Версия 1.4 • Android 8.0+ (APK) и iPhone (Safari → «На экран Домой» без App Store) • Бесплатно</span>
               </p>
             </div>
 
@@ -270,13 +281,23 @@
             <div class="wellness-card rounded-24 p-5 sm:p-8 text-center relative overflow-hidden max-w-sm mx-auto lg:max-w-none">
               
               <!-- Заголовок карточки QR -->
-              <div class="mb-4">
+              <div class="mb-3">
                 <span class="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 border border-emerald-200 mb-2">
                   Быстрый старт
                 </span>
                 <h2 class="text-base sm:text-lg font-bold text-textHeadline">
-                  Скачать прямо на смартфон
+                  Открыть прямо на смартфоне
                 </h2>
+                <div class="inline-flex rounded-xl bg-emerald-100/80 p-1 mt-2.5 border border-emerald-200/80">
+                  <button type="button" id="qr-tab-android"
+                          class="px-3 py-1 rounded-lg text-xs font-bold bg-emerald-600 text-white shadow-xs transition-all">
+                    Android (APK)
+                  </button>
+                  <button type="button" id="qr-tab-ios"
+                          class="px-3 py-1 rounded-lg text-xs font-bold text-textSecondary hover:text-textHeadline transition-all">
+                    iPhone (Веб-PWA)
+                  </button>
+                </div>
               </div>
 
               <!-- Контейнер QR-кода -->
@@ -288,7 +309,7 @@
               </div>
 
               <!-- Подпись под QR -->
-              <p class="text-xs sm:text-sm text-textSecondary font-medium mt-4 leading-relaxed max-w-xs mx-auto">
+              <p id="qr-caption" class="text-xs sm:text-sm text-textSecondary font-medium mt-4 leading-relaxed max-w-xs mx-auto">
                 Открыли с компьютера? Наведите камеру телефона, чтобы сразу скачать APK
               </p>
 
@@ -626,31 +647,55 @@
   <script>
     document.addEventListener("DOMContentLoaded", function () {
       
-      // 1. ДИНАМИЧЕСКАЯ ГЕНЕРАЦИЯ QR-КОДА
+      // 1. ДИНАМИЧЕСКАЯ ГЕНЕРАЦИЯ QR-КОДА (Android APK <-> iPhone PWA)
       let currentApkUrl = "https://github.com/hydroimperium/poradoc-web/releases/latest/download/PoraDoc-v1.4.apk";
+      const iosWebUrl = "https://hydroimperium.github.io/poradoc-web/app/";
+      let qrMode = "android";
       const qrContainer = document.getElementById("qrcode");
       const qrSvg = document.getElementById("qr-svg");
+      const qrTabAndroid = document.getElementById("qr-tab-android");
+      const qrTabIos = document.getElementById("qr-tab-ios");
+      const qrCaption = document.getElementById("qr-caption");
+
+      function renderQr(url) {
+        if (!window.QRCode || !qrContainer) return;
+        qrContainer.innerHTML = "";
+        new QRCode(qrContainer, {
+          text: url,
+          width: 176,
+          height: 176,
+          colorDark: "#0B2915",
+          colorLight: "#FFFFFF",
+          correctLevel: QRCode.CorrectLevel.M
+        });
+      }
+
+      function setQrMode(mode) {
+        qrMode = mode;
+        const isIos = mode === "ios";
+        if (qrTabAndroid && qrTabIos) {
+          qrTabAndroid.className = isIos
+            ? "px-3 py-1 rounded-lg text-xs font-bold text-textSecondary hover:text-textHeadline transition-all"
+            : "px-3 py-1 rounded-lg text-xs font-bold bg-emerald-600 text-white shadow-xs transition-all";
+          qrTabIos.className = isIos
+            ? "px-3 py-1 rounded-lg text-xs font-bold bg-emerald-600 text-white shadow-xs transition-all"
+            : "px-3 py-1 rounded-lg text-xs font-bold text-textSecondary hover:text-textHeadline transition-all";
+        }
+        if (qrCaption) {
+          qrCaption.textContent = isIos
+            ? "Наведите камеру iPhone, откройте в Safari → Поделиться → «На экран Домой»"
+            : "Открыли с компьютера? Наведите камеру телефона, чтобы сразу скачать APK";
+        }
+        renderQr(isIos ? iosWebUrl : currentApkUrl);
+      }
+
+      if (qrTabAndroid) qrTabAndroid.addEventListener("click", () => setQrMode("android"));
+      if (qrTabIos) qrTabIos.addEventListener("click", () => setQrMode("ios"));
 
       if (window.QRCode && qrContainer) {
         try {
-          const tempDiv = document.createElement("div");
-          new QRCode(tempDiv, {
-            text: currentApkUrl,
-            width: 176,
-            height: 176,
-            colorDark: "#0B2915",
-            colorLight: "#FFFFFF",
-            correctLevel: QRCode.CorrectLevel.M
-          });
-
-          // If dynamically generated successfully, mount into container
-          setTimeout(() => {
-            const canvasOrImg = tempDiv.querySelector("canvas, img");
-            if (canvasOrImg) {
-              if (qrSvg) qrSvg.remove();
-              qrContainer.appendChild(tempDiv);
-            }
-          }, 30);
+          if (qrSvg) qrSvg.remove();
+          renderQr(currentApkUrl);
         } catch (e) {
           console.warn("QRCode initialization fallback to inline SVG:", e);
         }
@@ -674,17 +719,9 @@
             if (lbl) {
               lbl.textContent = "Скачать " + apk.name;
             }
-            if (apk.browser_download_url !== currentApkUrl && window.QRCode && qrContainer) {
+            if (apk.browser_download_url !== currentApkUrl) {
               currentApkUrl = apk.browser_download_url;
-              qrContainer.innerHTML = "";
-              new QRCode(qrContainer, {
-                text: currentApkUrl,
-                width: 176,
-                height: 176,
-                colorDark: "#0B2915",
-                colorLight: "#FFFFFF",
-                correctLevel: QRCode.CorrectLevel.M
-              });
+              if (qrMode === "android") renderQr(currentApkUrl);
             }
           }
         })
