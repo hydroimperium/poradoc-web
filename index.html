@@ -182,7 +182,7 @@
         </div>
         <div class="flex items-center gap-1.5 sm:gap-2">
           <span class="text-lg sm:text-2xl font-extrabold tracking-tight text-textHeadline">PoraDoc</span>
-          <span class="px-1.5 sm:px-2 py-0.5 text-[10px] sm:text-xs font-semibold rounded-full bg-primaryContainer text-textHeadline border border-[#A7F3D0]">v1.4</span>
+          <span class="px-1.5 sm:px-2 py-0.5 text-[10px] sm:text-xs font-semibold rounded-full bg-primaryContainer text-textHeadline border border-[#A7F3D0]">v1.4.2</span>
         </div>
       </a>
 
@@ -243,14 +243,14 @@
             <!-- Блок скачивания -->
             <div class="w-full sm:w-auto flex flex-col items-start gap-3">
               <div class="w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
-                <a href="https://github.com/hydroimperium/poradoc-web/releases/latest/download/PoraDoc-v1.4.apk"
+                <a href="https://github.com/hydroimperium/poradoc-web/releases/latest/download/PoraDoc-v1.4.2.apk"
                    class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-7 py-4 rounded-2xl bg-gradient-to-r from-emerald-500 via-green-600 to-emerald-600 hover:from-emerald-400 hover:via-green-500 hover:to-emerald-500 text-white text-base font-extrabold shadow-button hover:shadow-button-hover hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.99] transition-all duration-200 group focus:outline-none"
-                   download="PoraDoc-v1.4.apk" id="hero-download-btn">
+                   download="PoraDoc-v1.4.2.apk" id="hero-download-btn">
                   <!-- Android Icon -->
                   <svg class="w-6 h-6 fill-current flex-shrink-0" viewBox="0 0 24 24">
                     <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-1.0003 0-.5517.4482-1.0002.9993-1.0002.5517 0 .9996.4485.9996 1.0002 0 .5517-.4479 1.0003-.9996 1.0003m-11.046 0c-.5511 0-.9993-.4486-.9993-1.0003 0-.5517.4482-1.0002.9993-1.0002.5517 0 .9996.4485.9996 1.0002 0 .5517-.4479 1.0003-.9996 1.0003m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.4116 13.8533 8.136 12 8.136c-1.8533 0-3.5902.2756-5.1368.8137L4.8409 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
                   </svg>
-                  <span id="hero-download-label">Скачать PoraDoc-v1.4.apk</span>
+                  <span id="hero-download-label">Скачать PoraDoc-v1.4.2.apk</span>
                   <!-- Download arrow icon -->
                   <svg class="w-5 h-5 flex-shrink-0 transition-transform duration-200 group-hover:translate-y-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
@@ -270,7 +270,7 @@
               <!-- Подпись под кнопкой -->
               <p class="text-xs sm:text-sm text-textSecondary font-medium flex items-center gap-1.5 flex-wrap">
                 <span class="inline-block w-2 h-2 rounded-full bg-emerald-500"></span>
-                <span>Android 1.4 (APK) • Веб 1.4.1 (iPhone Safari → «На экран Домой») • Бесплатно</span>
+                <span>Android 1.4.2 (APK) • Веб 1.4.2 (iPhone Safari → «На экран Домой») • Бесплатно</span>
               </p>
             </div>
 
@@ -648,7 +648,7 @@
     document.addEventListener("DOMContentLoaded", function () {
       
       // 1. ДИНАМИЧЕСКАЯ ГЕНЕРАЦИЯ QR-КОДА (Android APK <-> iPhone PWA)
-      let currentApkUrl = "https://github.com/hydroimperium/poradoc-web/releases/latest/download/PoraDoc-v1.4.apk";
+      let currentApkUrl = "https://github.com/hydroimperium/poradoc-web/releases/latest/download/PoraDoc-v1.4.2.apk";
       const iosWebUrl = "https://hydroimperium.github.io/poradoc-web/app/";
       let qrMode = "android";
       const qrContainer = document.getElementById("qrcode");
